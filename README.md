@@ -1,4 +1,4 @@
-# IW6MVM
+ # IW6MVM
 
 Cinematics and stuff for **Call of Duty: Ghosts** multiplayer: demos, free camera, actors, scenes and effects.
 
@@ -15,17 +15,17 @@ Press **Insert** in game to open the menu.
 
 | Key | Action |
 | --- | --- |
-| `Insert` | open / close the menu (can be changed in settings) |
-| `F5` | start / stop recording a demo |
-| `Space` | play / pause |
-| `<` `>` | frame by frame (Shift = 1 s, Ctrl = 5 s) |
-| `[` `]` | slow motion down / up |
-| `Home` | go to the start of the demo |
-| `K` | add a camera keyframe |
-| `F` / `G` / `B` | free camera / dolly / bone camera |
-| `E` / `Q` | camera up / down |
-| `-` / `+` | field of view |
-| `H` | show / hide the HUD |
+| **Insert** | open / close the menu (can be changed in settings) |
+| **F5** | start / stop recording a demo |
+| **Space** | play / pause |
+| **<  >** | frame by frame (Shift = 1 s, Ctrl = 5 s) |
+| **[  ]** | slow motion down / up |
+| **Home** | go to the start of the demo |
+| **K** | add a camera keyframe |
+| **F / G / B** | free camera / dolly / bone camera |
+| **E / Q** | camera up / down |
+| **- / +** | field of view |
+| **H** | show / hide the HUD |
 
 Ctrl + click on any number to type a value.
 
@@ -38,10 +38,9 @@ Ctrl + click on any number to type a value.
 
 ![singleplayer animations](docs/readme/sp-anims.gif)
 
-<p>
-  <img src="docs/readme/scope.webp" alt="scope" width="49%">
-  <img src="docs/readme/ladder.webp" alt="ladder" width="49%">
-</p>
+| | |
+| --- | --- |
+| ![scope](docs/readme/scope.webp) | ![ladder](docs/readme/ladder.webp) |
 
 ![menu](docs/readme/menu.webp)
 
@@ -53,12 +52,12 @@ Ctrl + click on any number to type a value.
 
 ## Videos
 
-- [First test](https://www.youtube.com/watch?v=JpdgxBg_yMk), made by Vents at the start of the project
-- [My showcase of the first version](https://www.youtube.com/watch?v=pAMYVAnWFcE) (a bit outdated now)
+- First test, made by [Vents](https://x.com/Ventsmvm) at the start of the project: https://www.youtube.com/watch?v=JpdgxBg_yMk
+- My showcase of the first version (outdated now): https://www.youtube.com/watch?v=pAMYVAnWFcE
 
 ## Contact
 
-Found a bug or got an idea? Hit me up on Twitter: [@sprxngh](https://x.com/sprxngh)
+found a bug or got an idea? hit me up on twitter: [@sprxngh](https://x.com/sprxngh)
 
 ## Credits
 
