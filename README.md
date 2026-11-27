@@ -62,7 +62,7 @@ Ctrl + click on any number to type a value.
         <img src="https://img.youtube.com/vi/JpdgxBg_yMk/maxresdefault.jpg" alt="First test by Vents">
       </a>
       <br>
-      <b>▶ First test</b><br>
+      <b> First test</b><br>
       made by <a href="https://x.com/Ventsmvm">Vents</a> at the start of the project
     </td>
     <td align="center" width="50%">
@@ -70,7 +70,7 @@ Ctrl + click on any number to type a value.
         <img src="https://img.youtube.com/vi/pAMYVAnWFcE/maxresdefault.jpg" alt="Showcase of the first version">
       </a>
       <br>
-      <b>▶ Showcase</b><br>
+      <b> Showcase</b><br>
       my showcase of the first version (outdated now)
     </td>
   </tr>
